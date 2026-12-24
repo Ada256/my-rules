@@ -12,6 +12,7 @@ payload:
   - DOMAIN-KEYWORD,nodeseek
   - DOMAIN-SUFFIX,rfchost.com
   - DOMAIN-SUFFIX,uhdnow.com
+  - DOMAIN-SUFFIX,uhdgo.com
   - DOMAIN-SUFFIX,stripe.com
   - DOMAIN-SUFFIX,anyrouter.top
   - DOMAIN-SUFFIX,withgoogle.com
